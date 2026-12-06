@@ -615,6 +615,7 @@
 
 ## Go 
 
+- [charmbracelet/cvt](https://github.com/charmbracelet/cvt) - A virtual terminal emulator for Go ⚡️
 - [golang/go](https://github.com/golang/go) - The Go programming language
 - [numtide/nix-auth](https://github.com/numtide/nix-auth) - Nix access-token management tool
 - [undg/autorotate](https://github.com/undg/autorotate) - Auto rotate 2in1 (touch)screens.
@@ -1769,6 +1770,7 @@
 
 ## Nix 
 
+- [yunfachi/nix-casino](https://github.com/yunfachi/nix-casino) - Have you ever wanted to use snake_case in Nix? No? Neither do I. Anyway, here it is.
 - [imincik/devmachine](https://github.com/imincik/devmachine) - Isolated, reproducible development environment powered by NixOS VM.
 - [NixOS/nixpkgs-swh](https://github.com/NixOS/nixpkgs-swh) - Send nixpkgs tarballs to Software Heritage [maintainer=@nlewo]
 - [tomberek/fastpkgs](https://github.com/tomberek/fastpkgs) - 
@@ -2427,7 +2429,7 @@
 - [beancount/beancount](https://github.com/beancount/beancount) - Beancount: Double-Entry Accounting from Text Files.
 - [beancount/fava](https://github.com/beancount/fava) - Fava - web interface for Beancount
 - [webrecorder/warcit](https://github.com/webrecorder/warcit) - Convert Directories, Files and ZIP Files to Web Archives (WARC)
-- [danted4/eaadhaar-pdf-signature-verifier](https://github.com/danted4/eaadhaar-pdf-signature-verifier) - Local e-Aadhaar (Aadhar) PDF digital signature verifier: pyHanko, CCA India 2022, Acrobat-style green tick. Not affiliated with UIDAI or Adobe.
+- [danted4/offline-pdf-signature-verifier](https://github.com/danted4/offline-pdf-signature-verifier) - Offline PDF signature verifier (previously e-Aadhaar PDF Signature Verifier). Verify e-Aadhaar (Aadhar), DigiLocker, eSign and other Indian digitally signed PDFs on your computer against CCA India roo
 - [imincik/nix-forge-registry](https://github.com/imincik/nix-forge-registry) - Container registry for Nix Forge
 - [NationalGalleryOfArt/opendata](https://github.com/NationalGalleryOfArt/opendata) - The National Gallery of Art Open Data Program
 - [fzakaria/omnibin](https://github.com/fzakaria/omnibin) - Every binary nixpkgs ever shipped, on your PATH.
