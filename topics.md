@@ -4215,6 +4215,8 @@
 
 ## others 
 
+- [yunfachi/nix-casino](https://github.com/yunfachi/nix-casino) - Have you ever wanted to use snake_case in Nix? No? Neither do I. Anyway, here it is.
+- [charmbracelet/cvt](https://github.com/charmbracelet/cvt) - A virtual terminal emulator for Go ⚡️
 - [imincik/devmachine](https://github.com/imincik/devmachine) - Isolated, reproducible development environment powered by NixOS VM.
 - [manic-systems/tack](https://github.com/manic-systems/tack) - a full-featured nix pinning system
 - [beancount/beancount](https://github.com/beancount/beancount) - Beancount: Double-Entry Accounting from Text Files.
@@ -5859,7 +5861,7 @@
 
 ## privacy 
 
-- [danted4/eaadhaar-pdf-signature-verifier](https://github.com/danted4/eaadhaar-pdf-signature-verifier) - Local e-Aadhaar (Aadhar) PDF digital signature verifier: pyHanko, CCA India 2022, Acrobat-style green tick. Not affiliated with UIDAI or Adobe.
+- [danted4/offline-pdf-signature-verifier](https://github.com/danted4/offline-pdf-signature-verifier) - Offline PDF signature verifier (previously e-Aadhaar PDF Signature Verifier). Verify e-Aadhaar (Aadhar), DigiLocker, eSign and other Indian digitally signed PDFs on your computer against CCA India roo
 - [asciimoo/nogon](https://github.com/asciimoo/nogon) - Your own search engine
 - [homarr-labs/homarr](https://github.com/homarr-labs/homarr) - A modern and easy to use dashboard. 80+ integrations. 20K+ icons built in. Authentication out of the box. No YAML, drag and drop configuration.
 - [alam00000/bentopdf](https://github.com/alam00000/bentopdf) - The Privacy First PDF Toolkit
