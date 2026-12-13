@@ -945,7 +945,7 @@
 - [bitly/go-simplejson](https://github.com/bitly/go-simplejson) - a Go package to interact with arbitrary JSON
 - [dgryski/dgoogauth](https://github.com/dgryski/dgoogauth) - Google Authenticator for Go
 - [direnv/direnv](https://github.com/direnv/direnv) - unclutter your .profile
-- [vbatts/go-mtree](https://github.com/vbatts/go-mtree) - File systems verification utility and library, in likeness of mtree(8)
+- [vbatts/go-mtree](https://github.com/vbatts/go-mtree) - File systems verification utility and library, in likenes to mtree(8) and going beyond
 - [libp2p/go-libp2p-discovery](https://github.com/libp2p/go-libp2p-discovery) - Active Peer Discovery
 - [micro/go-micro](https://github.com/micro/go-micro) - A framework for agents, tools and services
 - [libp2p/go-libp2p](https://github.com/libp2p/go-libp2p) - libp2p implementation in Go
@@ -2431,6 +2431,7 @@
 
 ## Python 
 
+- [Madnex/ScanSplitter](https://github.com/Madnex/ScanSplitter) - Split Scans of multiple photos into separate photos
 - [beancount/beancount](https://github.com/beancount/beancount) - Beancount: Double-Entry Accounting from Text Files.
 - [beancount/fava](https://github.com/beancount/fava) - Fava - web interface for Beancount
 - [webrecorder/warcit](https://github.com/webrecorder/warcit) - Convert Directories, Files and ZIP Files to Web Archives (WARC)
