@@ -814,7 +814,7 @@
 - [diggerhq/digger](https://github.com/diggerhq/digger) - Digger is an open source IaC orchestration tool. Digger allows you to run IaC in your existing CI pipeline ⚡️
 - [howeyc/crocgui](https://github.com/howeyc/crocgui) - GUI for croc
 - [metafates/mangal](https://github.com/metafates/mangal) - 📖 The most advanced (yet simple) cli manga downloader in the entire universe! Lua scrapers, export formats, anilist integration, fancy TUI and more!
-- [fleetdm/fleet](https://github.com/fleetdm/fleet) - Open device management
+- [fleetdm/fleet](https://github.com/fleetdm/fleet) - AI-native device management for every OS
 - [distr1/distri](https://github.com/distr1/distri) - a Linux distribution to research fast package management
 - [yuk7/wsldl](https://github.com/yuk7/wsldl) - Advanced WSL launcher / installer. (Win10 FCU x64/arm64 or later.)
 - [containers/podman-tui](https://github.com/containers/podman-tui) - Podman Terminal UI
@@ -945,7 +945,7 @@
 - [direnv/direnv](https://github.com/direnv/direnv) - unclutter your .profile
 - [vbatts/go-mtree](https://github.com/vbatts/go-mtree) - File systems verification utility and library, in likenes to mtree(8) and going beyond
 - [libp2p/go-libp2p-discovery](https://github.com/libp2p/go-libp2p-discovery) - Active Peer Discovery
-- [micro/go-micro](https://github.com/micro/go-micro) - A framework for agents, tools and services
+- [micro/go-micro](https://github.com/micro/go-micro) - A framework for apps, agents, and services
 - [libp2p/go-libp2p](https://github.com/libp2p/go-libp2p) - libp2p implementation in Go
 - [ksimka/go-is-not-good](https://github.com/ksimka/go-is-not-good) - A curated list of articles complaining that go (golang) isn't good enough
 - [Gurkengewuerz/cefgo](https://github.com/Gurkengewuerz/cefgo) - Go bindings for the Chromium Embedded Framework (CEF)
@@ -1201,7 +1201,7 @@
 - [Novavero-AI/nova-nix](https://github.com/Novavero-AI/nova-nix) - Nix implementation for Windows, macOS and Linux, in Haskell and C99: parser, lazy evaluator, store, builder and binary-cache substituter.
 - [dwayne/elm2nix](https://github.com/dwayne/elm2nix) - A CLI tool and build helper for packaging Elm applications with Nix.
 - [jeslie0/mkElmDerivation](https://github.com/jeslie0/mkElmDerivation) - A nix flake for simplifiying the packaging of elm projects, inspired by elm2nix.
-- [cachix/cachix](https://github.com/cachix/cachix) - Command line client for Nix binary cache hosting:
+- [cachix/cachix](https://github.com/cachix/cachix) - Command line client for Cachix
 - [NixOS/nixpkgs-update](https://github.com/NixOS/nixpkgs-update) - Updating nixpkgs packages since 2018
 - [aristanetworks/nix-serve-ng](https://github.com/aristanetworks/nix-serve-ng) - A drop-in replacement for nix-serve that is faster and more reliable
 - [utdemir/nix-tree](https://github.com/utdemir/nix-tree) - Interactively browse dependency graphs of Nix derivations.
@@ -1984,7 +1984,7 @@
 - [Cloudef/zig2nix](https://github.com/Cloudef/zig2nix) - Flake for packaging, building and running Zig projects.
 - [talyz/nixos-config](https://github.com/talyz/nixos-config) - My NixOS configuration
 - [GaetanLepage/nix-config](https://github.com/GaetanLepage/nix-config) - NixOS configuration for my personal computers
-- [AlexNabokikh/nix-config](https://github.com/AlexNabokikh/nix-config) - NixOS, Nix-Darwin and home-manager configurations.
+- [AlexNabokikh/nix-config](https://github.com/AlexNabokikh/nix-config) - My nix-darwin and home-manager configuration
 - [nix-community/nixpkgs.lib](https://github.com/nix-community/nixpkgs.lib) - nixpkgs lib for cheap instantiation [maintainer=@yunfachi] (with initial help from @blaggacao)
 - [oddlama/nix-config](https://github.com/oddlama/nix-config) - ❄️ My nix config and dotfiles
 - [aaronchall/config](https://github.com/aaronchall/config) - My all-in-one config for my computers. You can copy to get yourself started.
