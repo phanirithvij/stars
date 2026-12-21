@@ -1082,7 +1082,7 @@
 - [grandcat/zeroconf](https://github.com/grandcat/zeroconf) - mDNS / DNS-SD Service Discovery in pure Go (also known as Bonjour)
 - [cortexlabs/cortex](https://github.com/cortexlabs/cortex) - Production infrastructure for machine learning at scale
 - [anacrolix/torrent](https://github.com/anacrolix/torrent) - Full-featured BitTorrent client package and utilities
-- [yeasy/docker_practice](https://github.com/yeasy/docker_practice) - 容器领域开山之作，从入门到实战，全网破亿次阅读。| Docker Practice, the first book to introduce container techniques, with real devops practices. Over 100 Million's reads!
+- [yeasy/docker_practice](https://github.com/yeasy/docker_practice) - 容器领域开山之作，从入门到实战，全网破亿次阅读。| The first book to introduce container technology through real-world DevOps practices. Over 100 million reads!
 - [pion/webrtc](https://github.com/pion/webrtc) - Pure Go implementation of the WebRTC API
 - [caddyserver/caddy](https://github.com/caddyserver/caddy) - Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
 - [g3n/engine](https://github.com/g3n/engine) - Go 3D Game Engine (http://g3n.rocks)
@@ -1773,6 +1773,7 @@
 
 ## Nix 
 
+- [liberodark/nix-community-builder](https://github.com/liberodark/nix-community-builder) - 
 - [HeitorAugustoLN/cosmic-manager](https://github.com/HeitorAugustoLN/cosmic-manager) - Manage COSMIC desktop declaratively using home-manager
 - [rvveber/nixos-config](https://github.com/rvveber/nixos-config) - Modularized NixOS configuration; Multi-Host, Multi-User, Flakes, Disko, Home Manager, Stylix, SOPS, Hyprland and Quickshell.
 - [ngi-nix/infra](https://github.com/ngi-nix/infra) - NGI builder infrastructure configuration.
@@ -3327,6 +3328,7 @@
 
 ## TypeScript 
 
+- [doodlehead/Tierlist](https://github.com/doodlehead/Tierlist) - Quickly build a tierlist for your favourite TV shows, movies, anime or manga. Written using Typescript and React.
 - [TeXlyre/texlyre](https://github.com/TeXlyre/texlyre) - A local-first LaTeX & Typst web editor with real-time collaboration & offline support
 - [IgnisDa/ryot](https://github.com/IgnisDa/ryot) - Roll your own tracker!
 - [gristlabs/grist-core](https://github.com/gristlabs/grist-core) - Grist is the evolution of spreadsheets.
