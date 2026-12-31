@@ -1735,6 +1735,7 @@
 
 ## MDX 
 
+- [momeemt/monorepo](https://github.com/momeemt/monorepo) - Everything I own
 - [Xe/site](https://github.com/Xe/site) - The new frontend/backend code for https://xeiaso.net
 - [Sobeston/zig.guide](https://github.com/Sobeston/zig.guide) - Repo for https://zig.guide content. Get up to speed with Zig quickly.
 
@@ -2053,7 +2054,6 @@
 - [ChrisLAS/nix](https://github.com/ChrisLAS/nix) - 
 - [vereis/nix-config](https://github.com/vereis/nix-config) - Nix Configuration
 - [functionalops/nix-cookbook](https://github.com/functionalops/nix-cookbook) - A cookbook of snippets that show you how you can accomplish common tasks using the Nix expression language
-- [momeemt/monorepo](https://github.com/momeemt/monorepo) - Everything I own
 - [Suya1671/commafiles](https://github.com/Suya1671/commafiles) - My new dots, since my old ones broke
 - [sodiboo/system](https://github.com/sodiboo/system) - i use NixOS btw
 - [sodiboo/niri-flake](https://github.com/sodiboo/niri-flake) - Nix-native configuration for niri
@@ -3001,7 +3001,7 @@
 - [vn-ki/letterboxd-compare](https://github.com/vn-ki/letterboxd-compare) - Compare two letterboxd profiles. Letterboxd is a social movie discovery site where users rate the movies they watch.
 - [cilki/goldboot](https://github.com/cilki/goldboot) - Build golden images with CI
 - [calebsander/git-internals](https://github.com/calebsander/git-internals) - Source code for "Git Internals" blog post
-- [JakeStanger/ironbar](https://github.com/JakeStanger/ironbar) - Customisable Wayland GTK4 bar written in Rust.
+- [toadmytoad/ironbar](https://github.com/toadmytoad/ironbar) - Customisable Wayland GTK4 bar written in Rust.
 - [s3m/s3m](https://github.com/s3m/s3m) - CLI for streams of data in S3 buckets
 - [tweag/genealogos](https://github.com/tweag/genealogos) - Genealogos, a Nix sbom generator
 - [bnjbvr/cargo-machete](https://github.com/bnjbvr/cargo-machete) - Remove unused Rust dependencies with this one weird trick!
