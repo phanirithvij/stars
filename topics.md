@@ -2765,7 +2765,7 @@
 - [webui-dev/webui](https://github.com/webui-dev/webui) - Use any web browser or WebView as GUI, with your preferred language in the backend and modern web technologies in the frontend, all in a lightweight portable library.
 - [rh12503/triangula](https://github.com/rh12503/triangula) - Generate high-quality triangulated and polygonal art from images.
 - [r0x0r/pywebview](https://github.com/r0x0r/pywebview) - Build GUI for your Python program with JavaScript, HTML, and CSS
-- [irahorecka/youtube2audio](https://github.com/irahorecka/youtube2audio) - Convert YouTube videos to annotated MP3 and MP4 files
+- [irahorecka/youtube2audio](https://github.com/irahorecka/youtube2audio) - Convert YouTube videos and playlists to annotated MP3 and MP4 files
 - [jaseg/python-mpv](https://github.com/jaseg/python-mpv) - Python interface to the awesome mpv media player
 - [MattMcManis/Glow](https://github.com/MattMcManis/Glow) - mpv Config File Generator for Windows
 - [simonkrauter/NiGui](https://github.com/simonkrauter/NiGui) - Cross-platform desktop GUI toolkit written in Nim
@@ -3423,6 +3423,7 @@
 - [hall/kubenix](https://github.com/hall/kubenix) - Kubernetes management with Nix
 - [momeemt/monorepo](https://github.com/momeemt/monorepo) - Everything I own
 - [seaweedfs/seaweedfs](https://github.com/seaweedfs/seaweedfs) - SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortl
+- [badele/nix-homelab](https://github.com/badele/nix-homelab) - Homelab and dotfiles made with NixOS
 - [tazjin/nixery](https://github.com/tazjin/nixery) - Container registry which transparently builds images using the Nix package manager. Canonical repository is https://cs.tvl.fyi/depot/-/tree/tools/nixery
 - [dokku/dokku](https://github.com/dokku/dokku) - A docker-powered PaaS that helps you build and manage the lifecycle of applications
 - [rpardini/docker-registry-proxy](https://github.com/rpardini/docker-registry-proxy) - An HTTPS Proxy for Docker providing centralized configuration and caching of any registry (quay.io, DockerHub, registry.k8s.io, ghcr.io)
@@ -4238,6 +4239,7 @@
 
 ## others 
 
+- [m1cr0man/python-nixos-nspawn](https://github.com/m1cr0man/python-nixos-nspawn) - NixOS RFC-108 imperative container manager
 - [liberodark/nix-community-builder](https://github.com/liberodark/nix-community-builder) - 
 - [HeitorAugustoLN/cosmic-manager](https://github.com/HeitorAugustoLN/cosmic-manager) - Manage COSMIC desktop declaratively using home-manager
 - [Madnex/ScanSplitter](https://github.com/Madnex/ScanSplitter) - Split Scans of multiple photos into separate photos
@@ -5656,7 +5658,7 @@
 - [giandifra/flutter_cpit3](https://github.com/giandifra/flutter_cpit3) - A Flutter chat app that show how use same code for web mobile and desktop devices
 - [sp614x/optifine](https://github.com/sp614x/optifine) - 
 - [jmdugan/blocklists](https://github.com/jmdugan/blocklists) - Shared lists of problem domains people may want to block with hosts files
-- [jimmod/ShareToComputer](https://github.com/jimmod/ShareToComputer) - 
+- [jimmod/ShareToComputer](https://github.com/jimmod/ShareToComputer) - Share files, images, videos, and text/links between your phone and your computer (or other phones) over local Wi-Fi
 - [NMateu/flutter_transparent_app](https://github.com/NMateu/flutter_transparent_app) - An example app to show how to make flutter app transparent on Android
 - [google/built_value.dart](https://github.com/google/built_value.dart) - Immutable value types, enum classes, and serialization.
 - [JaredPotter/puppeteer-base-project](https://github.com/JaredPotter/puppeteer-base-project) - Simple base project showing puppeteer.
@@ -6114,7 +6116,7 @@
 - [angristan/palette](https://github.com/angristan/palette) - Extract color palette from an image with k-means and k-NN // Project for the AI/ML class at Hanyang University
 - [victorqribeiro/groupImg](https://github.com/victorqribeiro/groupImg) - A script in python to organize your images by similarity.
 - [elcorto/imagecluster](https://github.com/elcorto/imagecluster) - Cluster images based on image content using a pre-trained deep neural network, optional time distance scaling and hierarchical clustering.
-- [irahorecka/youtube2audio](https://github.com/irahorecka/youtube2audio) - Convert YouTube videos to annotated MP3 and MP4 files
+- [irahorecka/youtube2audio](https://github.com/irahorecka/youtube2audio) - Convert YouTube videos and playlists to annotated MP3 and MP4 files
 - [bwaldvogel/neighbourhood](https://github.com/bwaldvogel/neighbourhood) - Layer 2 network neighbourhood discovery tool that uses scapy
 - [Zulko/moviepy](https://github.com/Zulko/moviepy) - Video editing with Python
 - [metabrainz/picard](https://github.com/metabrainz/picard) - Picard is a cross-platform music tagger powered by the MusicBrainz database
@@ -7173,7 +7175,7 @@
 - [jitsi/jitsi-meet](https://github.com/jitsi/jitsi-meet) - Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.
 - [gwuhaolin/livego](https://github.com/gwuhaolin/livego) - live video streaming server in golang
 - [fzakaria/transcoding](https://github.com/fzakaria/transcoding) - A basic transcoding Golang server that utilizes FFMPEG over the command line
-- [irahorecka/youtube2audio](https://github.com/irahorecka/youtube2audio) - Convert YouTube videos to annotated MP3 and MP4 files
+- [irahorecka/youtube2audio](https://github.com/irahorecka/youtube2audio) - Convert YouTube videos and playlists to annotated MP3 and MP4 files
 - [bostrot/chewie](https://github.com/bostrot/chewie) - A chewie fork with a modern design and extra features - The video player for Flutter with a heart of gold
 - [UniversalMediaServer/UniversalMediaServer](https://github.com/UniversalMediaServer/UniversalMediaServer) - A DLNA, UPnP and HTTP(S) Media Server.
 - [Zulko/moviepy](https://github.com/Zulko/moviepy) - Video editing with Python
@@ -7513,7 +7515,7 @@
 - [CodingTrain/website-archive](https://github.com/CodingTrain/website-archive) - Archive of the Coding Train website (first version)
 - [scivision/PyLivestream](https://github.com/scivision/PyLivestream) - Pure Python FFmpeg-based live video / audio streaming to YouTube, Facebook, Periscope, Twitch, and more
 - [artyshko/smd](https://github.com/artyshko/smd) - Spotify Music Downloader
-- [irahorecka/youtube2audio](https://github.com/irahorecka/youtube2audio) - Convert YouTube videos to annotated MP3 and MP4 files
+- [irahorecka/youtube2audio](https://github.com/irahorecka/youtube2audio) - Convert YouTube videos and playlists to annotated MP3 and MP4 files
 - [kanishka-linux/kawaii-player](https://github.com/kanishka-linux/kawaii-player) - Multimedia player, media library manager and portable media server with PC-To-PC casting feature.
 
 ## zig 
