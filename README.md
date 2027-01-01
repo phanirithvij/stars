@@ -1663,7 +1663,7 @@
 - [android/user-interface-samples](https://github.com/android/user-interface-samples) - Multiple samples showing the best practices in the user interface on Android.
 - [nongdenchet/Shortcuts](https://github.com/nongdenchet/Shortcuts) - Sample app tutorial for querying shortcuts from API 25 (to build android launcher)
 - [OfficeDev/ui-fabric-android](https://github.com/OfficeDev/ui-fabric-android) - This repo has been moved. See website for new url.
-- [jimmod/ShareToComputer](https://github.com/jimmod/ShareToComputer) - 
+- [jimmod/ShareToComputer](https://github.com/jimmod/ShareToComputer) - Share files, images, videos, and text/links between your phone and your computer (or other phones) over local Wi-Fi
 - [muzei/muzei](https://github.com/muzei/muzei) - Muzei Live Wallpaper for Android
 - [AtifSayings/Animatoo](https://github.com/AtifSayings/Animatoo) - A lightweight and easy-to-use Android library that provides many activity transition animations.
 - [LibreShift/red-moon](https://github.com/LibreShift/red-moon) - Android screen filter app for night time phone use.
@@ -1776,6 +1776,7 @@
 
 ## Nix 
 
+- [m1cr0man/python-nixos-nspawn](https://github.com/m1cr0man/python-nixos-nspawn) - NixOS RFC-108 imperative container manager
 - [liberodark/nix-community-builder](https://github.com/liberodark/nix-community-builder) - 
 - [HeitorAugustoLN/cosmic-manager](https://github.com/HeitorAugustoLN/cosmic-manager) - Manage COSMIC desktop declaratively using home-manager
 - [rvveber/nixos-config](https://github.com/rvveber/nixos-config) - Modularized NixOS configuration; Multi-Host, Multi-User, Flakes, Disko, Home Manager, Stylix, SOPS, Hyprland and Quickshell.
@@ -2784,7 +2785,7 @@
 - [elcorto/imagecluster](https://github.com/elcorto/imagecluster) - Cluster images based on image content using a pre-trained deep neural network, optional time distance scaling and hierarchical clustering.
 - [amueller/word_cloud](https://github.com/amueller/word_cloud) - A little word cloud generator in Python
 - [artyshko/smd](https://github.com/artyshko/smd) - Spotify Music Downloader
-- [irahorecka/youtube2audio](https://github.com/irahorecka/youtube2audio) - Convert YouTube videos to annotated MP3 and MP4 files
+- [irahorecka/youtube2audio](https://github.com/irahorecka/youtube2audio) - Convert YouTube videos and playlists to annotated MP3 and MP4 files
 - [vimalloc/flask-jwt-extended](https://github.com/vimalloc/flask-jwt-extended) - An open source Flask extension that provides JWT support (with batteries included)!
 - [Eyra-is/Eyra](https://github.com/Eyra-is/Eyra) - 
 - [rootkiwi/an2linuxserver](https://github.com/rootkiwi/an2linuxserver) - Sync Android notifications encrypted to a Linux desktop
